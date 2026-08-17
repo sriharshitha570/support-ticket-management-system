@@ -1,0 +1,6 @@
+{
+  "name": "Support Ticket Management System",
+  "description": "Production-grade MERN stack ticket system with JWT authentication, role-based permissions (Customer/Agent), Redux state management, and real-time MongoDB Atlas support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
